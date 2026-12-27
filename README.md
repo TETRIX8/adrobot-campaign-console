@@ -1,5 +1,9 @@
 # Adrobot Campaign Console
 
+Сделал небольшую панель для тестовых кампаний в Keitaro. Оператор работает в браузере, запросы принимает FastAPI.
+
+`#keitaro` `#fastapi` `#реклама`
+
 Adrobot — небольшая операторская панель для тестирования работы с Keitaro. Backend написан на FastAPI + SQLAlchemy, frontend — на обычном HTML/CSS/JavaScript, поэтому для UI не нужен отдельный Node toolchain.
 
 ## Возможности
